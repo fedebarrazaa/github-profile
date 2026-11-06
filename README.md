@@ -1,4 +1,4 @@
-## 💫 About Me:
+## 💫 Sobre mi:
 👋 ¡Hola! Soy Federico Barraza<br>🎓Software Developer Jr. y por momentos periodista <br>💻 Apasionado por las tecnologias
 
 ## 💻 Tech Stack:
